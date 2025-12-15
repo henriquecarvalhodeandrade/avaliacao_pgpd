@@ -9,12 +9,12 @@ Este repositório contém as soluções para as 5 tarefas da avaliação de Prog
 O código-fonte está organizado em pacotes Java dentro do diretório `src/` e segue a seguinte estrutura:
 
 * `README.md`: Instruções gerais, documentação teórica e links.
-* `RELATORIO.md`: Relatório comparativo e análise crítica (Tarefa 5).
-* `src/shared/`: Contém as classes base (`Filosofo`, `Garfo`, `Logger`) usadas em todas as tarefas.
-* `src/tarefa1/`: Implementação com deadlock.
-* `src/tarefa2/`: Solução com ordem diferente (prevenção de deadlock).
-* `src/tarefa3/`: Solução com semáforos (limite N-1).
-* `src/tarefa4/`: Solução com monitores (garantia de fairness).
+* `ex05/`: Relatório comparativo e análise crítica (Tarefa 5).
+* `base/`: Contém as classes base (`Filosofo`, `Garfo`, `Logger`) usadas em todas as tarefas.
+* `ex01/`: Implementação com deadlock.
+* `ex02/`: Solução com ordem diferente (prevenção de deadlock).
+* `ex03/`: Solução com semáforos (limite N-1).
+* `ex04/`: Solução com monitores (garantia de fairness).
 
 ## 🛠️ Instruções de Compilação e Execução
 
